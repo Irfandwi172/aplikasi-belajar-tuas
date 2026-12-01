@@ -1,0 +1,12 @@
+.tap-start { position: fixed; inset: 0; z-index: 5000; display: flex; align-items: center; justify-content: center; padding: 20px; cursor: pointer;
+  background: linear-gradient(135deg, #74b9ff 0%, #0984e3 55%, #16a085 100%); }
+.tap-start-card { text-align: center; color: #fff; }
+.tap-start-logo { width: 96px; height: 96px; margin: 0 auto 16px; border-radius: 50%; background: #fff; color: var(--primary-blue); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 30px; box-shadow: 0 6px 0 rgba(0,0,0,0.15); }
+.tap-start h1 { font-size: 28px; font-weight: 900; text-shadow: 2px 2px 0 rgba(0,0,0,0.15); }
+.tap-start p { font-weight: 800; opacity: 0.9; margin-bottom: 26px; }
+.tap-start-btn { display: inline-block; background: #fff; color: #28618f; font-weight: 900; font-size: 20px; padding: 14px 34px; border-radius: 999px; box-shadow: 0 6px 0 rgba(0,0,0,0.15); animation: tapPulse 1.4s ease-in-out infinite; }
+.tap-start small { display: block; margin-top: 14px; font-weight: 700; opacity: 0.9; }
+@keyframes tapPulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.07); } }
+.mute-fab { position: fixed; right: 16px; bottom: 16px; z-index: 10001; width: 48px; height: 48px; border-radius: 50%; border: 3px solid #fff; background: var(--primary-blue); color: #fff; font-size: 22px; cursor: pointer; box-shadow: 0 5px 0 #2980b9, 0 8px 18px rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; }
+.mute-fab:active { transform: translateY(3px); box-shadow: 0 2px 0 #2980b9; }
+@media (max-width: 600px) { .mute-fab { bottom: calc(80px + env(safe-area-inset-bottom)); right: 12px; width: 42px; height: 42px; font-size: 19px; } }

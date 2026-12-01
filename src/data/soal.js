@@ -1,0 +1,23 @@
+// Bank soal IPA Tuas kelas 8
+export const BANK_SOAL_TUAS = [
+        { q: 'Titik tetap tempat batang tuas berputar disebut...', opts: ['Titik Kuasa', 'Titik Tumpu', 'Titik Beban', 'Lengan Gaya'], ans: 1, exp: 'Titik tumpu adalah poros tempat tuas bertumpu dan berputar.' },
+        { q: 'Gunting kertas, tang, dan jungkat-jungkit merupakan contoh tuas jenis...', opts: ['Pertama', 'Kedua', 'Ketiga', 'Keempat'], ans: 0, exp: 'Tuas jenis pertama memiliki titik tumpu di antara beban dan kuasa.' },
+        { q: 'Pada tuas jenis kedua, bagian yang berada di tengah adalah...', opts: ['Titik Tumpu', 'Titik Kuasa', 'Titik Beban', 'Lengan Kuasa'], ans: 2, exp: 'Tuas jenis kedua memiliki urutan Tumpu — Beban — Kuasa.' },
+        { q: 'Manakah alat di bawah ini yang termasuk tuas jenis kedua?', opts: ['Pinset', 'Gunting', 'Gerobak dorong roda satu', 'Stapler'], ans: 2, exp: 'Gerobak dorong memiliki beban di tengah dan roda (tumpu) di depan.' },
+        { q: 'Pinset dan stapler termasuk tuas jenis ketiga karena...', opts: ['Titik tumpu di tengah', 'Titik beban di tengah', 'Titik kuasa di tengah', 'Tidak memiliki tumpu'], ans: 2, exp: 'Saat menjepit pinset atau menekan stapler, jari (kuasa) berada di tengah.' },
+        { q: 'Rumus kesetimbangan tuas yang benar adalah...', opts: ['w × Lk = F × Lb', 'w × Lb = F × Lk', 'w + Lb = F + Lk', 'w / Lb = F / Lk'], ans: 1, exp: 'Momen beban (w × Lb) harus sama dengan momen kuasa (F × Lk).' },
+        { q: 'Beban 120 N diletakkan pada Lb = 0,5 m. Jika Lk = 2 m, berapa gaya kuasa (F) agar seimbang?', opts: ['20 N', '30 N', '40 N', '60 N'], ans: 1, exp: 'F = (w × Lb) / Lk = (120 × 0,5) / 2 = 30 N.' },
+        { q: 'Keuntungan mekanis (KM) tuas jika Lk = 3 m dan Lb = 0,5 m adalah...', opts: ['1,5', '3', '6', '9'], ans: 2, exp: 'KM = Lk / Lb = 3 / 0,5 = 6.' },
+        { q: 'Agar gaya kuasa yang dikeluarkan semakin kecil, maka lengan kuasa harus dibuat...', opts: ['Lebih pendek dari Lb', 'Sama dengan Lb', 'Lebih panjang dari Lb', 'Nol meter'], ans: 2, exp: 'Semakin panjang lengan kuasa (Lk), keuntungan mekanis makin besar dan gaya F makin kecil.' },
+        { q: 'Saat kaki manusia berjinjit, sistem gerak tersebut menerapkan prinsip tuas jenis...', opts: ['Pertama', 'Kedua', 'Ketiga', 'Bukan tuas'], ans: 1, exp: 'Saat berjinjit, ujung jari kaki = tumpu, berat badan = beban di tengah, otot betis = kuasa.' },
+        { q: 'Gerakan lengan mengangkat barbel dengan sendi siku sebagai poros termasuk tuas jenis...', opts: ['Pertama', 'Kedua', 'Ketiga', 'Majemuk'], ans: 2, exp: 'Otot bisep (kuasa) berada di antara siku (tumpu) dan tangan (beban).' },
+        { q: 'Saat kepala menengadah ke atas, sendi leher berperan sebagai titik tumpu. Ini adalah tuas jenis...', opts: ['Pertama', 'Kedua', 'Ketiga', 'Ganda'], ans: 0, exp: 'Sendi leher berada di tengah antara beban kepala dan kuasa otot leher belakang.' },
+        { q: 'Sebuah batu 200 N diungkit dengan gaya 50 N. Berapa keuntungan mekanisnya?', opts: ['2', '4', '5', '10'], ans: 1, exp: 'KM = w / F = 200 / 50 = 4.' },
+        { q: 'Jarak antara titik beban dengan titik tumpu disebut...', opts: ['Lengan Kuasa', 'Lengan Beban', 'Gaya Berat', 'Keuntungan Mekanis'], ans: 1, exp: 'Lengan beban (Lb) adalah jarak dari titik beban ke titik tumpu.' },
+        { q: 'BENAR atau SALAH: Pesawat sederhana dapat mengurangi besar usaha (W) yang dilakukan.', opts: ['BENAR', 'SALAH'], ans: 1, isBS: true, exp: 'SALAH! Pesawat sederhana hanya mempermudah kerja (memperkecil gaya), bukan mengurangi total usaha.' },
+        { q: 'Pemecah kemiri dan pembuka tutup botol adalah contoh tuas jenis...', opts: ['Pertama', 'Kedua', 'Ketiga', 'Keempat'], ans: 1, exp: 'Keduanya menempatkan beban di tengah antara tumpu dan kuasa.' },
+        { q: 'Jika w = 80 N, Lb = 1 m, dan F = 20 N, berapa panjang Lk agar tuas setimbang?', opts: ['2 m', '3 m', '4 m', '5 m'], ans: 2, exp: 'Lk = (w × Lb) / F = (80 × 1) / 20 = 4 m.' },
+        { q: 'Satuan Internasional (SI) untuk gaya kuasa (F) dan berat beban (w) adalah...', opts: ['Kilogram (kg)', 'Meter (m)', 'Newton (N)', 'Joule (J)'], ans: 2, exp: 'Gaya dan berat dalam SI dinyatakan dalam satuan Newton (N).' },
+        { q: 'Tuas jenis kedua selalu memiliki keuntungan mekanis...', opts: ['Kurang dari 1', 'Sama dengan 0', 'Lebih besar dari 1', 'Negatif'], ans: 2, exp: 'Pada tuas jenis II, Lk selalu lebih panjang daripada Lb sehingga KM > 1.' },
+        { q: 'Pencabut paku pada palu saat digunakan mencabut paku bekerja sebagai tuas jenis...', opts: ['Pertama', 'Kedua', 'Ketiga', 'Katrol'], ans: 0, exp: 'Kepala palu yang menyentuh kayu menjadi titik tumpu di tengah antara paku (beban) dan gagang (kuasa).' }
+    ];
