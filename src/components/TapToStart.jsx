@@ -7,7 +7,6 @@ export default function TapToStart({ onStart }) {
       <div className="tap-start-card">
         <div className="tap-start-logo">IPAS</div>
         <h1>APLIKASI BELAJAR TUAS</h1>
-        <p>SMPN 28 SURABAYA</p>
         <div className="tap-start-btn">👆 Ketuk untuk memulai</div>
         <small>Aktifkan suara agar belajar lebih seru 🎵</small>
       </div>

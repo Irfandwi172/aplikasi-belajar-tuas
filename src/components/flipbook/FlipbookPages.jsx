@@ -65,7 +65,7 @@ function Cover() {
         <polygon points="110,92 92,120 128,120" fill="#1A6FA8" stroke="#2c3e50" strokeWidth="3" />
       </svg>
       <div className="fb-cover-footer">
-        <div className="fb-cover-uni">SMPN 28 SURABAYA • TEKNOLOGI PENDIDIKAN UNESA</div>
+        <div className="fb-cover-uni">TEKNOLOGI PENDIDIKAN UNESA</div>
         <div className="fb-cover-blue-tag">Kurikulum Merdeka • IPA Terpadu</div>
         <div className="fb-swipe-hint">Klik tombol ▶ atau pojok halaman untuk membuka buku →</div>
       </div>
